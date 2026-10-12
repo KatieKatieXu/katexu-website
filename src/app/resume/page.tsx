@@ -31,7 +31,7 @@ export default function ResumePage() {
         </h1>
         
         <a
-          href="/KateXu_Resume_7_27.pdf"
+          href="/katexu1004.pdf"
           download="KateXu_Resume.pdf"
           className="px-4 py-2 bg-[#111111] text-white text-sm font-semibold rounded-full hover:bg-[#00a86b] transition-colors flex items-center gap-2"
           onClick={() => posthog.capture("resume_downloaded")}
@@ -48,7 +48,7 @@ export default function ResumePage() {
       {/* Desktop: iframe PDF viewer fills remaining space */}
       <div className="hidden md:flex flex-1 w-full">
         <iframe
-          src="/KateXu_Resume_7_27.pdf"
+          src="/katexu1004.pdf"
           className="w-full h-full border-0"
           style={{ minHeight: "calc(100vh - 80px)" }}
           title="Kate Xu Resume"
@@ -76,7 +76,7 @@ export default function ResumePage() {
             </div>
           )}
           <iframe
-            src="/KateXu_Resume_7_27.pdf#view=FitH"
+            src="/katexu1004.pdf#view=FitH"
             className="w-full h-full border-0"
             title="Kate Xu Resume"
             onLoad={() => setIframeLoaded(true)}
@@ -86,7 +86,7 @@ export default function ResumePage() {
 
         {/* Tap to open full PDF — fallback for mobile browsers that don't render iframe PDFs well */}
         <a
-          href="/KateXu_Resume_7_27.pdf"
+          href="/katexu1004.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-4 mb-6 px-5 py-2.5 bg-white border border-gray-200 rounded-full text-sm font-medium text-gray-600 hover:text-[#111111] hover:border-[#111111] transition-colors shadow-sm flex items-center gap-2"
