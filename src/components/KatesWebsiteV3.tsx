@@ -20,6 +20,7 @@ import KatesWebsiteV2, {
   projects,
   workflows,
   type Project,
+  VetraCurrentCover,
 } from "@/components/KatesWebsiteV2";
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -847,7 +848,7 @@ function tileReel(project: Project): Media[] {
 
 const isVideoSrc = (src: string) => src.endsWith(".mp4") || src.endsWith(".webm");
 
-function TileShow({ project }: { project: Project }) {
+function ProjectReel({ project }: { project: Project }) {
   const reduce = useReducedMotion();
   const reel = tileReel(project);
   const [idx, setIdx] = useState(0);
@@ -901,6 +902,11 @@ function TileShow({ project }: { project: Project }) {
       </motion.div>
     </AnimatePresence>
   );
+}
+
+function TileShow({ project }: { project: Project }) {
+  if (project.key === "vetra") return <VetraCurrentCover />;
+  return <ProjectReel project={project} />;
 }
 
 // The expansion choreography: the clicked cover GLIDES to its landing slot
