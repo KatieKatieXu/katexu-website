@@ -128,7 +128,7 @@ export const projects: Project[] = [
     title: "Vetra Studio",
     description:
       "An AI canvas for product owners to create slides, demos, animations, and websites. I led product strategy, research, workspace design, and launch.",
-    images: ["/vetra-landing-current.jpg"],
+    images: ["/vetra-studio-current-hero.png"],
     liveUrl: "https://www.vetraai.com/",
     liveLabel: "Visit Vetra Studio",
     reflection: [
@@ -462,87 +462,20 @@ function StorytellingSkillBlock() {
 // ───────────────────────────────────────────────────────────────────────────
 const imgSrc = (img: ProjectImage) => (typeof img === "string" ? img : img.src);
 
-// A compact reconstruction of Vetra Studio's current landing hero. It uses
-// the product's official background and mark so the portfolio cover stays
-// recognizable at both grid and mobile sizes without cropping a screenshot.
+// The current Vetra Studio landing page, shown intact inside a quiet 4:3 field.
+// The breathing room keeps the vivid product visual from competing with the
+// surrounding portfolio grid and preserves every piece of the real interface.
 export function VetraCurrentCover({ className = "" }: { className?: string }) {
-  const modes = [
-    "Static Slides",
-    "Interactive Slides",
-    "Import",
-    "Design Space",
-    "Video",
-    "Animation",
-    "Website",
-  ];
-
   return (
     <div
-      className={`relative h-full w-full overflow-hidden bg-[#b460a8] text-white ${className}`}
+      className={`relative h-full w-full overflow-hidden bg-[#f6f6f5] ${className}`}
       aria-label="Vetra Studio product homepage"
     >
       <img
-        src="/vetra-landing-current.jpg"
-        alt=""
-        aria-hidden
-        className="absolute inset-0 h-full w-full object-cover"
+        src="/vetra-studio-current-hero.png"
+        alt="Vetra Studio homepage with the Start for free action"
+        className="absolute inset-0 h-full w-full object-cover object-center"
       />
-      <div aria-hidden className="absolute inset-0 bg-black/[0.03]" />
-
-      <div className="absolute left-[5%] right-[5%] top-[5%] flex h-[11%] items-center justify-between rounded-full bg-white/95 px-[3%] text-[#1c1b20] shadow-[0_5px_18px_rgba(49,20,66,0.14)] backdrop-blur-sm">
-        <div className="flex min-w-0 items-center gap-1.5">
-          <img
-            src="/vetra-mark-current.png"
-            alt=""
-            aria-hidden
-            className="h-[18px] w-[18px] shrink-0"
-          />
-          <span className="truncate text-[9px] font-semibold tracking-[-0.15px]">
-            Vetra Studio
-          </span>
-        </div>
-        <span className="rounded-full bg-[#9f3aac] px-2.5 py-1 text-[6px] font-semibold text-white">
-          Sign up
-        </span>
-      </div>
-
-      <div className="absolute inset-x-[8%] top-[23%] text-center drop-shadow-[0_2px_8px_rgba(38,20,56,0.2)]">
-        <p className="text-[20px] font-semibold leading-[1.08] tracking-[-0.7px]">
-          Hands-on canvas for expressive
-          <br />
-          and functional visuals
-        </p>
-        <p className="mx-auto mt-2 max-w-[270px] text-[8px] font-medium leading-[1.35] text-white/90">
-          Built for product owners to harness code-driven design without opening an IDE.
-        </p>
-        <span className="mt-2.5 inline-flex rounded-full bg-white px-3 py-1 text-[7px] font-semibold text-[#59215f] shadow-[0_4px_12px_rgba(43,16,53,0.14)]">
-          Start creating
-        </span>
-      </div>
-
-      <div className="absolute left-1/2 top-[58%] h-[20%] w-[51%] -translate-x-1/2 rounded-[10px] border border-white/45 bg-white/80 p-2 text-[#5c5261] shadow-[0_10px_28px_rgba(52,22,67,0.18)] backdrop-blur-md">
-        <p className="text-[7px] font-medium">What would you like to create?</p>
-        <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between">
-          <div className="flex gap-1">
-            <span className="h-3 w-3 rounded bg-[#f1e9f4]" />
-            <span className="h-3 w-3 rounded bg-[#f1e9f4]" />
-          </div>
-          <span className="grid h-4 w-4 place-items-center rounded-full bg-[#9f3aac] text-[7px] text-white">
-            ↑
-          </span>
-        </div>
-      </div>
-
-      <div className="absolute bottom-[5%] left-1/2 flex w-[88%] -translate-x-1/2 items-center justify-center gap-1">
-        {modes.map((mode) => (
-          <span
-            key={mode}
-            className="whitespace-nowrap rounded-full border border-white/40 bg-white/75 px-1.5 py-1 text-[5.5px] font-semibold text-[#4a344e] backdrop-blur-sm"
-          >
-            {mode}
-          </span>
-        ))}
-      </div>
     </div>
   );
 }
