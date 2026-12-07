@@ -34,7 +34,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 ### Portfolio access
 
 Set `PORTFOLIO_PASSWORD` as a Secret environment variable for Production in the
-Vercel project. Choose a randomly generated password of 20 to 256 characters.
+Vercel project. Choose a unique password you can share with reviewers.
 Set it for Preview too if those builds should be accessible, and use a different
 test password in `.env.local` for local development. Deploy after adding or
 changing the variable. The site returns 503 if the variable is missing or invalid.

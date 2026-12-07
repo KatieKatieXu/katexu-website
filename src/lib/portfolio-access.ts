@@ -13,7 +13,7 @@ export const privateHeaders = {
 
 export function getPortfolioPassword() {
   const password = process.env.PORTFOLIO_PASSWORD;
-  return password && password.length >= 20 && password.length <= 256 ? password : null;
+  return password && password.length <= 256 ? password : null;
 }
 
 export function passwordMatches(input: string, password: string) {
